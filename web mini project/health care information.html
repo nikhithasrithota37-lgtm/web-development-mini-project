@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HealthCare - Your Health Matters</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4faff;
+    color: #333;
+}
+
+header {
+    background: #087e8b;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(120deg, #087e8b, #55c5c9);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: white;
+    color: #087e8b;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #087e8b;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.card h3 {
+    color: #087e8b;
+    margin: 15px 0;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.tips {
+    background: #e5f7f7;
+}
+
+.tips ul {
+    max-width: 650px;
+    margin: auto;
+    text-align: left;
+    line-height: 2.2;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    background: #087e8b;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+footer {
+    background: #07545c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>💚 HealthCare</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Your Health, Our Priority</h1>
+    <p>Learn about health, wellness and healthy living.</p>
+    <a href="#services" class="btn">Explore Services</a>
+</div>
+
+<section id="about">
+    <h2>About Healthcare</h2>
+    <p>
+        Welcome to HealthCare Information Website.
+        Our goal is to provide useful information about
+        health, fitness, nutrition and disease prevention.
+        Stay informed and make healthier lifestyle choices.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Health Services</h2>
+
+    <div class="services">
+
+        <div class="card">
+            <div class="icon">🩺</div>
+            <h3>Health Checkup</h3>
+            <p>Learn why regular health checkups are important.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥗</div>
+            <h3>Nutrition</h3>
+            <p>Discover balanced nutrition and healthy food habits.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏃</div>
+            <h3>Fitness</h3>
+            <p>Understand the benefits of regular physical activity.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">❤️</div>
+            <h3>Heart Health</h3>
+            <p>Learn about heart health and preventive care.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="tips" id="tips">
+    <h2>Daily Health Tips</h2>
+
+    <ul>
+        <li>💧 Drink enough water throughout the day.</li>
+        <li>🥦 Eat a balanced and nutritious diet.</li>
+        <li>😴 Maintain a regular sleep schedule.</li>
+        <li>🚶 Stay physically active.</li>
+        <li>🧘 Take breaks and manage stress.</li>
+        <li>🩺 Visit a healthcare professional when needed.</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="message" style="margin-top:15px;"></p>
+</section>
+
+<footer>
+    <p>© 2026 HealthCare Information Website</p>
+    <p>Stay Healthy | Stay Safe</p>
+</footer>
+
+<script>
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("message").textContent =
+        "Thank you! Your message has been entered.";
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>
